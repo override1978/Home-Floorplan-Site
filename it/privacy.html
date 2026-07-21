@@ -42,7 +42,7 @@
     <section class="policy-sheet privacy-document">
       <article class="policy-section policy-lead" id="responsible">
         <h1>Privacy Policy</h1>
-        <p class="policy-updated">Ultimo aggiornamento: 29 giugno 2026</p>
+        <p class="policy-updated">Ultimo aggiornamento: 21 luglio 2026</p>
         <p>Home Floorplan è sviluppata e mantenuta da <strong>Maurizio Cinti</strong>, sviluppatore indipendente con base in Italia. L'app nasce con un principio semplice: le informazioni che descrivono la tua casa devono restare sotto il tuo controllo, prima di tutto sul tuo iPad.</p>
         <p class="policy-callout"><strong>In breve:</strong> Home Floorplan è progettata per tenere i dati della tua casa sul tuo dispositivo. Non gestisco un server che li raccoglie, non li vedo e non li uso mai per pubblicità o profilazione.</p>
         <h2>Chi è responsabile</h2>
@@ -76,8 +76,17 @@
         <p>Anche la planimetria che disegni, incluse stanze, layout, arredi, marker degli accessori e immagini importate per il ricalco, resta sul dispositivo. Nulla di tutto questo viene trasmesso a me.</p>
         <p class="legal-note">Base giuridica: esecuzione del servizio richiesto, art. 6(1)(b) GDPR, e legittimo interesse a fornire le funzioni principali dell'app, art. 6(1)(f) GDPR.</p>
 
+        <h3>Sincronizzazione iCloud</h3>
+        <p>Le tue planimetrie, i marker degli accessori e le impostazioni si sincronizzano tra i tuoi dispositivi attraverso il tuo database iCloud privato, gestito da Apple. Non posso accedere a questi dati, e non passano mai da un server di Home Floorplan.</p>
+        <p>Eliminando l'app rimuovi la copia locale; per rimuovere anche i dati sincronizzati, elimina i dati iCloud dell'app dalle Impostazioni di iPadOS.</p>
+        <p class="legal-note">Base giuridica: esecuzione del servizio richiesto, art. 6(1)(b) GDPR.</p>
+
+        <h3>Presenza in casa (opzionale)</h3>
+        <p>Per adattare i suggerimenti quando sei in casa o fuori, l'app può monitorare un singolo geofence attorno alla tua casa, interamente sul dispositivo. Viene ricavato solo uno stato presente/assente: le tue coordinate e i tuoi spostamenti non vengono mai registrati né trasmessi. Puoi revocare l'accesso alla posizione in qualsiasi momento dalle Impostazioni di iPadOS.</p>
+        <p class="legal-note">Base giuridica: consenso tramite il permesso di sistema sulla posizione, art. 6(1)(a) GDPR.</p>
+
         <h3>Apple WeatherKit</h3>
-        <p>Per mostrare le condizioni esterne accanto alle stanze, l'app può richiedere dati meteo ad Apple WeatherKit usando le coordinate approssimative della tua casa. L'app non usa tracciamento continuo o in background della posizione e non traccia la tua posizione o quella della tua famiglia.</p>
+        <p>Per mostrare le condizioni esterne accanto alle stanze, l'app può richiedere dati meteo ad Apple WeatherKit usando le coordinate approssimative della tua casa. Oltre al geofence opzionale per la presenza descritto sopra, l'app non traccia la tua posizione, e i tuoi spostamenti non vengono mai registrati né trasmessi.</p>
         <p>La richiesta è gestita da Apple ed è soggetta alla <a href="https://www.apple.com/legal/privacy/">Privacy Policy di Apple</a>.</p>
         <p class="legal-note">Base giuridica: legittimo interesse a fornire la funzione meteo, art. 6(1)(f) GDPR.</p>
       </article>
@@ -92,6 +101,7 @@
           <li>Non invia lo storico grezzo degli eventi e non passa mai attraverso un server di Home Floorplan.</li>
         </ul>
         <p>L'uso del provider è regolato dal tuo accordo con quel servizio e dalla sua privacy policy, per esempio <a href="https://www.anthropic.com/legal/privacy">Anthropic</a> o <a href="https://openai.com/policies/privacy-policy">OpenAI</a>. Puoi disattivare le funzioni AI o rimuovere la chiave API in qualsiasi momento.</p>
+        <p>Se usi l'input vocale, la tua voce viene trascritta con il riconoscimento vocale di Apple, che può elaborare l'audio sui server Apple secondo la <a href="https://www.apple.com/legal/privacy/">Privacy Policy di Apple</a>. Al provider AI che hai scelto viene inviato solo il testo risultante.</p>
         <p class="legal-note">Base giuridica: consenso, dato attivando la funzione, art. 6(1)(a) GDPR.</p>
       </article>
 
@@ -129,6 +139,7 @@
           <li>Elimina l'app per rimuovere i dati salvati localmente sul dispositivo.</li>
           <li>Revoca l'accesso HomeKit nelle Impostazioni di iPadOS per impedire all'app di leggere i dati della casa.</li>
           <li>Disattiva le funzioni AI o rimuovi la chiave API per interrompere le richieste AI.</li>
+          <li>Elimina i dati iCloud dell'app dalle Impostazioni di iPadOS per rimuovere planimetrie e impostazioni sincronizzate dal tuo iCloud.</li>
         </ul>
       </article>
 

@@ -42,7 +42,7 @@
     <section class="policy-sheet privacy-document">
       <article class="policy-section policy-lead" id="responsible">
         <h1>Privacy Policy</h1>
-        <p class="policy-updated">Last updated: June 29, 2026</p>
+        <p class="policy-updated">Last updated: July 21, 2026</p>
         <p>Home Floorplan is built and maintained by <strong>Maurizio Cinti</strong>, an independent developer based in Italy. The app is designed to keep the information that describes your home under your control, on your iPad first.</p>
         <p class="policy-callout"><strong>The short version:</strong> Home Floorplan keeps your home data on your device by design. I do not run a server that collects it, I do not see it, and I never use it for advertising or profiling.</p>
         <h2>Who is responsible</h2>
@@ -76,8 +76,17 @@
         <p>The floorplan you draw, including rooms, layout, furniture, accessory markers and any image you import to trace over, is also stored on your device. None of this is transmitted to me.</p>
         <p class="legal-note">Legal basis: performance of the service you requested, Art. 6(1)(b) GDPR, and legitimate interest in providing the app's core features, Art. 6(1)(f) GDPR.</p>
 
+        <h3>iCloud sync</h3>
+        <p>Your floorplans, accessory markers and app settings sync between your devices through your private iCloud database, operated by Apple. I cannot access this data, and it never passes through a Home Floorplan server.</p>
+        <p>Deleting the app removes the local copy; to remove synced data as well, delete the app's iCloud data in iPadOS Settings.</p>
+        <p class="legal-note">Legal basis: performance of the service you requested, Art. 6(1)(b) GDPR.</p>
+
+        <h3>Home presence (optional)</h3>
+        <p>To adapt suggestions when you are home or away, the app can monitor a single geofence around your home, entirely on your device. Only a home/away state is derived: your coordinates and movements are never recorded or transmitted. You can revoke location access at any time in iPadOS Settings.</p>
+        <p class="legal-note">Legal basis: consent through the system location permission, Art. 6(1)(a) GDPR.</p>
+
         <h3>Apple WeatherKit</h3>
-        <p>To show outdoor conditions next to your rooms, the app may request weather data from Apple WeatherKit using your home's approximate coordinates. The app does not use continuous or background location tracking and does not track your or your family's location.</p>
+        <p>To show outdoor conditions next to your rooms, the app may request weather data from Apple WeatherKit using your home's approximate coordinates. Beyond the optional presence geofence described above, the app does not track your location, and your movements are never recorded or transmitted.</p>
         <p>This request is handled by Apple and is subject to <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</p>
         <p class="legal-note">Legal basis: legitimate interest in providing the weather feature, Art. 6(1)(f) GDPR.</p>
       </article>
@@ -92,6 +101,7 @@
           <li>It does not send raw event history and it never passes through a Home Floorplan server.</li>
         </ul>
         <p>Your use of that provider is governed by your own agreement with them, including their privacy policy, for example <a href="https://www.anthropic.com/legal/privacy">Anthropic</a> or <a href="https://openai.com/policies/privacy-policy">OpenAI</a>. You can turn AI features off or remove your API key at any time.</p>
+        <p>If you use voice input, your speech is transcribed using Apple's Speech Recognition, which may process audio on Apple servers under <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>. Only the resulting text is sent to your chosen AI provider.</p>
         <p class="legal-note">Legal basis: consent, given by enabling the feature, Art. 6(1)(a) GDPR.</p>
       </article>
 
@@ -129,6 +139,7 @@
           <li>Delete the app to remove locally stored data from your device.</li>
           <li>Revoke HomeKit access in iPadOS Settings to stop the app reading your home data.</li>
           <li>Turn off AI features or remove your API key to stop AI-related requests.</li>
+          <li>Delete the app's iCloud data in iPadOS Settings to remove synced floorplans and settings from your iCloud.</li>
         </ul>
       </article>
 
